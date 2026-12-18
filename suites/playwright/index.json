@@ -1,0 +1,1 @@
+[{"sha":"2267b1e6451765ab8d799da7e5e891441a11b55a","date":"2026-12-18T12:30:35Z","wpt_revision":null,"suite":"playwright","totals":{"tests":525,"pass":450,"expected_fail":62,"unexpected":0,"timeout":11,"crash":0,"error":0,"skip":2,"infra":0,"flaky":0,"subtests":0,"subfail":0,"subtest_unreported":0,"time_ms":285191.0}}]
