@@ -1,1 +1,1 @@
-{"sha":"00c9332fe7351e159d7e6f45296b5ed8402b3085","previous_sha":"ead66f0657e57b13117b938d27b2fac850e7cc79","wpt_revision":null,"suite":"extension-corpus","comparable":true,"regressions":[],"new_timeouts":[],"newly_measured":[],"fixes":[],"infra":[],"flaky":[]}
+{"sha":"2cc1c7528505fde8edd233722aa0bca0b4c3fbf5","previous_sha":"00c9332fe7351e159d7e6f45296b5ed8402b3085","wpt_revision":null,"suite":"extension-corpus","comparable":true,"regressions":[],"new_timeouts":[],"newly_measured":[],"fixes":[],"infra":[],"flaky":[]}
